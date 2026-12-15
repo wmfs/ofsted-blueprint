@@ -1,3 +1,32 @@
+## [1.18.0](https://github.com/wmfs/ofsted-blueprint/compare/v1.17.0...v1.18.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#986](https://github.com/wmfs/ofsted-blueprint/issues/986)) ([73da044](https://github.com/wmfs/ofsted-blueprint/commit/73da044eb07f6a39672077b9c7df518f09ee3e7b))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#969](https://github.com/wmfs/ofsted-blueprint/issues/969)) ([239f8fc](https://github.com/wmfs/ofsted-blueprint/commit/239f8fc6259813ea1fc31d936b3e57b1e767d26f))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#970](https://github.com/wmfs/ofsted-blueprint/issues/970)) ([c1b0dc4](https://github.com/wmfs/ofsted-blueprint/commit/c1b0dc4209f2110390d9da22c94ed5a08d6a9264))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#973](https://github.com/wmfs/ofsted-blueprint/issues/973)) ([776cda1](https://github.com/wmfs/ofsted-blueprint/commit/776cda15bb3a85e43199e3702ecb636d7cfa033b))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#976](https://github.com/wmfs/ofsted-blueprint/issues/976)) ([f10b6f7](https://github.com/wmfs/ofsted-blueprint/commit/f10b6f7d334d839e1536633a2ccaa3f3bc76777b))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#977](https://github.com/wmfs/ofsted-blueprint/issues/977)) ([fdd2326](https://github.com/wmfs/ofsted-blueprint/commit/fdd23264345e09928de2f3ee9421ceb79c4218d8))
+* **deps-dev:** update dependency @wmfs/tymly to v1.326.0 ([#971](https://github.com/wmfs/ofsted-blueprint/issues/971)) ([7a251dd](https://github.com/wmfs/ofsted-blueprint/commit/7a251dd613235bb1190889f2b0db116a4fef3382))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#972](https://github.com/wmfs/ofsted-blueprint/issues/972)) ([0228aca](https://github.com/wmfs/ofsted-blueprint/commit/0228aca5aca62e7cda28e75aafc0041457b4301d))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#975](https://github.com/wmfs/ofsted-blueprint/issues/975)) ([d1c6ef7](https://github.com/wmfs/ofsted-blueprint/commit/d1c6ef74c83b5b23fcfcec7fb31ff6f0de6122c9))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#982](https://github.com/wmfs/ofsted-blueprint/issues/982)) ([e861f64](https://github.com/wmfs/ofsted-blueprint/commit/e861f646ffead472fd3e64075212cfb9913b2189))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.58.0 ([#974](https://github.com/wmfs/ofsted-blueprint/issues/974)) ([363e0e0](https://github.com/wmfs/ofsted-blueprint/commit/363e0e0cbdfab355e6e01a5f97db732fee08fad6))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#978](https://github.com/wmfs/ofsted-blueprint/issues/978)) ([2ab2269](https://github.com/wmfs/ofsted-blueprint/commit/2ab2269c44f932b5290096330429cec9b6ce2f7c))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#980](https://github.com/wmfs/ofsted-blueprint/issues/980)) ([72a621c](https://github.com/wmfs/ofsted-blueprint/commit/72a621c8bfb23b8c0f973de4447518b1e5f42192))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#983](https://github.com/wmfs/ofsted-blueprint/issues/983)) ([81bd398](https://github.com/wmfs/ofsted-blueprint/commit/81bd398f47dae650c37690fc71307781dc74ad97))
+* **deps-dev:** update dependency semantic-release to v26 ([#984](https://github.com/wmfs/ofsted-blueprint/issues/984)) ([4e4295c](https://github.com/wmfs/ofsted-blueprint/commit/4e4295c39fd0183d0aa0f8e3e39efeeee6f59739))
+* **deps-dev:** update devdependencies (non-major) ([#985](https://github.com/wmfs/ofsted-blueprint/issues/985)) ([41dd80b](https://github.com/wmfs/ofsted-blueprint/commit/41dd80bf5fae27d81d7537df323fdcd043e522a9))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([37953be](https://github.com/wmfs/ofsted-blueprint/commit/37953bea6b7821b8bd556e6c8282e8cb9eb1e7fc))
+* use wmfs/tymly-ci@1 [sc-34622] ([#981](https://github.com/wmfs/ofsted-blueprint/issues/981)) ([4b4ff34](https://github.com/wmfs/ofsted-blueprint/commit/4b4ff34bf4e5eeff00092600738a5f1db2fdb6b7))
+
 ## [1.17.0](https://github.com/wmfs/ofsted-blueprint/compare/v1.16.0...v1.17.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
