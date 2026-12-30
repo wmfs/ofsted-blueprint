@@ -1,3 +1,16 @@
+## [1.18.1](https://github.com/wmfs/ofsted-blueprint/compare/v1.18.0...v1.18.1) (2026-12-30)
+
+### Bug Fix(es) :bug:
+
+* [sc-35481] Banner link matches the text around it ([#991](https://github.com/wmfs/ofsted-blueprint/issues/991)) ([51d200c](https://github.com/wmfs/ofsted-blueprint/commit/51d200ca25139da6b56f78a1d4db40c13239c207))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#988](https://github.com/wmfs/ofsted-blueprint/issues/988)) ([e48cf3c](https://github.com/wmfs/ofsted-blueprint/commit/e48cf3c9df70d9b52d8f3e67c6813df91f37ffe6))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.59.0 ([#987](https://github.com/wmfs/ofsted-blueprint/issues/987)) ([4723f95](https://github.com/wmfs/ofsted-blueprint/commit/4723f9518a69e45619f6aef68a45f5ee2a5a50c8))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.60.0 ([#989](https://github.com/wmfs/ofsted-blueprint/issues/989)) ([81f2d7e](https://github.com/wmfs/ofsted-blueprint/commit/81f2d7e3f6a7da2aef4f671d690c9abf1ba5ff8c))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#990](https://github.com/wmfs/ofsted-blueprint/issues/990)) ([516c1b8](https://github.com/wmfs/ofsted-blueprint/commit/516c1b80823b5136ddd9d9b24041b5f8b1e2c97e))
+
 ## [1.18.0](https://github.com/wmfs/ofsted-blueprint/compare/v1.17.0...v1.18.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
